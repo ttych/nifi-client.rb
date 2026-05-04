@@ -43,5 +43,6 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency 'simplecov', '~> 0.22'
 
   spec.add_dependency 'clamp', '~> 1.5', '>= 1.5.2'
+  spec.add_dependency 'logger', '~> 1.7'
   spec.add_dependency 'terminal-table', '~> 4.0'
 end
